@@ -1,6 +1,6 @@
 This is demo application build on Asp Net core to deploy in service fabric cluster Ubuntu
 
-**Changes that need to perform **
+**Changes that need to perform in visual Studio 2019**
 
 1) Update the Runtime Identifier to linux-x64
 Open all the service .csproj files and update the RuntimeIdentifier as shown below
@@ -21,3 +21,6 @@ Open all the service .csproj files and update the RuntimeIdentifier as shown bel
 `</ExeHost>`
 `</EntryPoint>`
 `</CodePackage>`
+
+3)Select Release and build the application.
+4)Select the Service fabric solution from solution explorer and publish to the Azure Service fabric cluster.
