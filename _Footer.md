@@ -1,1 +1,1 @@
-For Visual studio 2017 please refer to https://devblogs.microsoft.com/premier-developer/running-net-core-2-0-applications-in-a-linux-service-fabric-cluster-on-azure/
+If you publishing using Visual studio 2017 please refer to https://devblogs.microsoft.com/premier-developer/running-net-core-2-0-applications-in-a-linux-service-fabric-cluster-on-azure/
