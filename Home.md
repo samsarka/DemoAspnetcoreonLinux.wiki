@@ -23,4 +23,5 @@ Open all the service .csproj files and update the RuntimeIdentifier as shown bel
 `</CodePackage>`
 
 3)Select Release and build the application.
+
 4)Select the Service fabric solution from solution explorer and publish to the Azure Service fabric cluster.
