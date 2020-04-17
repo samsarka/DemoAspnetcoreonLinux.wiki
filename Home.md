@@ -1,5 +1,4 @@
-This is demo application build on Asp Net core to deploy in service fabric cluster Ubuntu
-
+This is demo application build on Asp Net core to deploy in service fabric cluster (Ubuntu 16 x62)
 **Changes that need to perform in visual Studio 2019**
 
 1) Update the Runtime Identifier to linux-x64
@@ -7,9 +6,10 @@ Open all the service .csproj files and update the RuntimeIdentifier as shown bel
 
 `<PropertyGroup>`
 `<OutputType>Exe</OutputType>`
-`<TargetFramework>netcoreapp2.0</TargetFramework>`
+`<TargetFramework>netcoreapp3.1</TargetFramework>`
 `<IsServiceFabricServiceProject>True</IsServiceFabricServiceProject>`
 `<RuntimeIdentifier>linux-x64</RuntimeIdentifier>`
+`<IsPackable>true</IsPackable>`
 `</PropertyGroup>`
 
 2) Update the ServiceManifest.xml to remove .exe extension from Stateless1.exe to Stateless1 ``as shown below
